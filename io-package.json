@@ -1,0 +1,413 @@
+{
+  "common": {
+    "name": "aura",
+    "version": "0.9.213",
+    "titleLang": {
+      "en": "Aura",
+      "de": "Aura",
+      "ru": "Aura",
+      "pt": "Aura",
+      "nl": "Aura",
+      "fr": "Aura",
+      "it": "Aura",
+      "es": "Aura",
+      "pl": "Aura",
+      "uk": "Aura",
+      "zh-cn": "Aura"
+    },
+    "desc": {
+      "en": "Modern visualization dashboard for ioBroker",
+      "de": "Modernes Visualisierungs-Dashboard für ioBroker",
+      "ru": "Современная панель визуализации для ioBroker",
+      "pt": "Painel de visualização moderno para ioBroker",
+      "nl": "Modern visualisatiedashboard voor ioBroker",
+      "fr": "Tableau de bord de visualisation moderne pour ioBroker",
+      "it": "Dashboard di visualizzazione moderna per ioBroker",
+      "es": "Panel de visualización moderno para ioBroker",
+      "pl": "Nowoczesny panel wizualizacji dla ioBroker",
+      "uk": "Сучасна панель візуалізації для ioBroker",
+      "zh-cn": "ioBroker 的现代可视化仪表板"
+    },
+    "authors": [
+      "Hermann Dering <aura@dering-online.de>"
+    ],
+    "keywords": [
+      "visualization",
+      "dashboard",
+      "vis",
+      "tablet",
+      "ical",
+      "calendar",
+      "evcc",
+      "gauge",
+      "chart"
+    ],
+    "icon": "aura.png",
+    "extIcon": "https://raw.githubusercontent.com/hdering/ioBroker.aura/master/admin/aura.png",
+    "messagebox": true,
+    "logTransporter": true,
+    "type": "visualization",
+    "licenseInformation": {
+      "license": "MIT",
+      "type": "free"
+    },
+    "mode": "daemon",
+    "compact": false,
+    "tier": 3,
+    "connectionType": "local",
+    "dataSource": "push",
+    "noIntro": true,
+    "platform": "Javascript/Node.js",
+    "adminUI": {
+      "config": "json"
+    },
+    "localLinks": {
+      "frontend": {
+        "link": "%protocol%://%ip%:8095/",
+        "name": {
+          "en": "Aura Frontend",
+          "de": "Aura Frontend",
+          "ru": "Aura Frontend",
+          "pt": "Aura Frontend",
+          "nl": "Aura Frontend",
+          "fr": "Aura Frontend",
+          "it": "Aura Frontend",
+          "es": "Aura Frontend",
+          "pl": "Aura Frontend",
+          "uk": "Aura Frontend",
+          "zh-cn": "Aura Frontend"
+        }
+      },
+      "backend": {
+        "link": "%protocol%://%ip%:8095/#/admin",
+        "name": {
+          "en": "Aura Backend",
+          "de": "Aura Backend",
+          "ru": "Aura Backend",
+          "pt": "Aura Backend",
+          "nl": "Aura Backend",
+          "fr": "Aura Backend",
+          "it": "Aura Backend",
+          "es": "Aura Backend",
+          "pl": "Aura Backend",
+          "uk": "Aura Backend",
+          "zh-cn": "Aura Backend"
+        }
+      }
+    },
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.20"
+      }
+    ],
+    "news": {
+      "0.9.213": {
+        "en": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "de": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "ru": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "pt": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "nl": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "fr": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "it": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "es": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "pl": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "uk": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)",
+        "zh-cn": "fix(meta): remove unpublished 0.9.212 from io-package news (E2004)"
+      },
+      "0.9.211": {
+        "en": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "de": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "ru": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "pt": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "nl": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "fr": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "it": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "es": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "pl": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "uk": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency",
+        "zh-cn": "chore(lint): remove obsolete eslint devDeps, fix workflow concurrency"
+      },
+      "0.9.210": {
+        "en": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "de": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "ru": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "pt": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "nl": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "fr": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "it": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "es": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "pl": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "uk": "fix(ts): use optional chain for unsubscribe call in CalendarWidget",
+        "zh-cn": "fix(ts): use optional chain for unsubscribe call in CalendarWidget"
+      },
+      "0.9.205": {
+        "en": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "de": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "ru": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "pt": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "nl": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "fr": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "it": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "es": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "pl": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "uk": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations",
+        "zh-cn": "fix(adapter): migrate stale themeMode role on adapter start; fix(adapter): fix ioBroker adapter checker role violations"
+      },
+      "0.9.204": {
+        "en": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "de": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "ru": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "pt": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "nl": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "fr": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "it": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "es": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "pl": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "uk": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells",
+        "zh-cn": "feat(custom-layout): extend last-change to all data-bearing cell types; feat(custom-layout): add last-change timestamp to data cells"
+      },
+      "0.9.203": {
+        "en": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "de": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "ru": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "pt": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "nl": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "fr": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "it": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "es": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "pl": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "uk": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity",
+        "zh-cn": "fix(frontend): stabilize idle-return timer via ref — prevent spurious resets; fix(frontend): guard idleReturnDelay against undefined (NaN setTimeout); feat(frontend): idle return — auto-switch to default tab after inactivity"
+      },
+      "0.9.202": {
+        "en": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "de": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "ru": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "pt": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "nl": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "fr": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "it": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "es": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "pl": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "uk": "fix(carousel): disable scroll-snap CSS when autoRotate is active",
+        "zh-cn": "fix(carousel): disable scroll-snap CSS when autoRotate is active"
+      }
+    }
+  },
+  "native": {
+    "customUrl": "",
+    "port": 8095,
+    "socketPort": 8082,
+    "socketSecure": false,
+    "socketUrl": "",
+    "secure": false,
+    "certPublic": "",
+    "certPrivate": "",
+    "certChained": "",
+    "fsRoots": [
+      {
+        "label": "ioBroker Files",
+        "path": "/opt/iobroker/iobroker-data/files"
+      }
+    ],
+    "fsAllowWrite": false,
+    "timerTickSeconds": 30
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": "If adapter connected to ioBroker",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "config",
+      "type": "channel",
+      "common": {
+        "name": "Configuration"
+      },
+      "native": {}
+    },
+    {
+      "_id": "config.dashboard",
+      "type": "state",
+      "common": {
+        "name": "Dashboard configuration",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": true,
+        "def": "{\"widgets\":[]}"
+      },
+      "native": {}
+    },
+    {
+      "_id": "config.themeMode",
+      "type": "channel",
+      "common": {
+        "name": "Theme mode overrides (frontend & admin independently)"
+      },
+      "native": {}
+    },
+    {
+      "_id": "config.themeMode.frontend",
+      "type": "state",
+      "common": {
+        "name": "Frontend theme mode ('dark'|'light'|''); empty = no override",
+        "type": "string",
+        "role": "level.mode.color",
+        "read": true,
+        "write": true,
+        "def": "",
+        "states": {
+          "dark": "dark",
+          "light": "light"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "config.themeMode.admin",
+      "type": "state",
+      "common": {
+        "name": "Admin theme mode ('dark'|'light'|''); empty = no override",
+        "type": "string",
+        "role": "level.mode.color",
+        "read": true,
+        "write": true,
+        "def": "",
+        "states": {
+          "dark": "dark",
+          "light": "light"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "navigate",
+      "type": "channel",
+      "common": {
+        "name": "Navigation"
+      },
+      "native": {}
+    },
+    {
+      "_id": "navigate.url",
+      "type": "state",
+      "common": {
+        "name": "Navigate to URL or tab slug",
+        "type": "string",
+        "role": "url",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "admin",
+      "type": "channel",
+      "common": {
+        "name": "Admin access"
+      },
+      "native": {}
+    },
+    {
+      "_id": "timers",
+      "type": "channel",
+      "common": {
+        "name": "Zeitschaltuhren (timer widgets)"
+      },
+      "native": {}
+    },
+    {
+      "_id": "admin.pinHash",
+      "type": "state",
+      "common": {
+        "name": "Admin PIN hash (FNV-1a, managed by frontend)",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "calendar",
+      "type": "channel",
+      "common": {
+        "name": "Calendar fetch relay"
+      },
+      "native": {}
+    },
+    {
+      "_id": "calendar.request",
+      "type": "state",
+      "common": {
+        "name": "Calendar fetch request (JSON: {id, url})",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "calendar.response",
+      "type": "state",
+      "common": {
+        "name": "Calendar fetch response (JSON: {id, content|error})",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "logs",
+      "type": "channel",
+      "common": {
+        "name": "Adapter log stream (for AdapterLogsWidget)"
+      },
+      "native": {}
+    },
+    {
+      "_id": "logs.latest",
+      "type": "state",
+      "common": {
+        "name": "Latest log entry (JSON, updated on every system log)",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    }
+  ]
+}
